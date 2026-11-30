@@ -1,9 +1,36 @@
-## Описание будет добавлено позже...
+# KoJosWeatherBot :)
+
+#### eng:
+KoJosWeatherBot is a Telegram weather bot built with Python and aiogram. It provides current weather and weekly forecasts, supports Russian and English, and lets each user save and search by a favorite city. Weather data is provided by Open-Meteo.
+
 
 # Version 1.2.3
-## @KoJosWeatherBot telegram bot in development
+## @KoJosWeatherBot telegram bot
 ## *My *First Project* In **Python***
 
+## Run locally (Windows / PowerShell)
+
+1. Install Python 3.10 or newer.
+2. Create a virtual environment and install dependencies:
+
+   ```powershell
+   py -m venv .venv
+   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+   ```
+
+3. Create `.env` from the example and add your Telegram bot token:
+
+   ```powershell
+   Copy-Item .env.example .env
+   ```
+
+   Open `.env` and replace the example value for `BOT_TOKEN`. Never commit this file.
+
+4. Start the bot from the project directory:
+
+   ```powershell
+   .\.venv\Scripts\python.exe main.py
+   ```
 
 
 ### Changes 1.2.3
