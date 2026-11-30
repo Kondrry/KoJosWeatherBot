@@ -1,78 +1,9 @@
-# KoJosWeatherBot :)
+## Описание будет добавлено позже...
 
-#### eng:
-KoJosWeatherBot is a Telegram weather bot built with Python and aiogram. It provides current weather and weekly forecasts, supports Russian and English, and lets each user save and search by a favorite city. Weather data is provided by Open-Meteo.
-
-#### ru:
-KoJosWeatherBot — телеграм-бот о погоде, созданный на Python и aiogram. Он показывает текущую погоду и прогноз на неделю, поддерживает русский и английский языки и позволяет сохранять любимый город для быстрого поиска. Данные о погоде предоставляет Open-Meteo.
-
-## Run locally (Windows / PowerShell)
-
-1. Install Python 3.10 or newer.
-2. Create a virtual environment and install dependencies:
-
-   ```powershell
-   py -m venv .venv
-   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-   ```
-
-3. Create `.env` from the example and add your Telegram bot token:
-
-   ```powershell
-   Copy-Item .env.example .env
-   ```
-
-   Open `.env` and replace the example value for `BOT_TOKEN`. Never commit this file.
-
-4. Start the bot from the project directory:
-
-   ```powershell
-   .\.venv\Scripts\python.exe main.py
-   ```
-
-The SQLite database is created automatically on first startup. Keep `.env` and `weather_report_bot.db` private.
-
-## Запуск локально (Windows / PowerShell)
-
-1. Установи Python версии 3.10 или новее.
-2. Создай виртуальное окружение и установи зависимости:
-
-   ```powershell
-   py -m venv .venv
-   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-   ```
-
-3. Создай `.env` по примеру и укажи токен Telegram-бота:
-
-   ```powershell
-   Copy-Item .env.example .env
-   ```
-
-   Открой `.env` и замени пример на свой `BOT_TOKEN`. Не добавляй этот файл в Git.
-
-4. Запусти бота из папки проекта:
-
-   ```powershell
-   .\.venv\Scripts\python.exe main.py
-   ```
-
-При первом запуске SQLite-база создаётся автоматически. Не публикуй `.env` и `weather_report_bot.db`.
-
-# Version 1.3.0
+# Version 1.2.3
+## @KoJosWeatherBot telegram bot in development
 ## *My *First Project* In **Python***
 
-
-
-### Changes 1.3.0
-#### eng:
-- Added Russian and English language selection, with each user's preference saved in the database.
-- Added an option to get current weather or a weekly forecast using the saved favorite city.
-- Localized bot messages, keyboards, weather descriptions, wind directions, weekdays, and command descriptions.
-
-#### ru:
-- Добавлен выбор русского и английского языков с сохранением настройки каждого пользователя в базе данных.
-- Добавлена возможность получать текущую погоду и прогноз на неделю для сохранённого любимого города.
-- Переведены сообщения и кнопки бота, описания погоды, направления ветра, дни недели и описания команд.
 
 
 ### Changes 1.2.3
